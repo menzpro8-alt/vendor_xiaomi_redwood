@@ -25806,6 +25806,7 @@ cc_prebuilt_library_shared {
                 "vendor.nxp.hardware.nfc@2.0",
                 "android.hardware.secure_element@1.0",
                 "libbase",
+                "libbase_shim",
                 "libcutils",
                 "libhardware",
                 "libhardware_legacy",
