@@ -63,7 +63,12 @@ restart_syscall: 1
 rt_sigreturn: 1
 getrandom: 1
 madvise: 1
-inotify_init: 1
+inotify_init1: 1
+faccessat2: 1
+rseq: 1
+sendmsg: 1
+setsockopt: 1
+fsetxattr: 1
 inotify_add_watch: 1
 inotify_rm_watch: 1
 
@@ -78,7 +83,6 @@ tgkill: 1
 rt_sigaction: 1
 rt_tgsigqueueinfo: 1
 #mprotect: arg2 in 0x1|0x2
-munmap: 1
 #mmap: arg2 in 0x1|0x2
 geteuid: 1
 getgid: 1
